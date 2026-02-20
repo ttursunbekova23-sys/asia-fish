@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASIA FISH | Меню</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <img src="logo.jpg" alt="Logo" class="main-logo">
+            <h1>ASIA FISH</h1>
+            <p>РОЛЛЫ • ПИЦЦА</p>
+            
+            <div class="main-action-buttons">
+                <div class="action-box red-bg">🚗 ЕСТЬ ДОСТАВКА</div>
+                <a href="tel:+996509842001" class="action-box red-bg">📞 ПОЗВОНИТЬ</a>
+            </div>
+
+            <div class="wa-container">
+                <a href="https://wa.me/996509842001" class="wa-mini">WhatsApp 1</a>
+                <a href="https://wa.me/996705119233" class="wa-mini">WhatsApp 2</a>
+            </div>
+
+            <nav class="main-nav">
+                <a href="#sets-section" class="nav-item">🍱 ВЫГОДНЫЕ СЕТЫ</a>
+                <a href="#rolls-section" class="nav-item">🍣 МЕНЮ РОЛЛОВ</a>
+                <a href="#other-section" class="nav-item">🍕 ПИЦЦА, WOK & ЕЩЕ</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="sets-section" class="content-section">
+        <h2 class="cat-title">ВЫГОДНЫЕ СЕТЫ</h2>
+        <div class="sets-grid">
+            <div class="card" onclick="showInfo('SET: BABY', 'Состав: Пицца детская, курица фри в сырном соусе, наггетсы. Цена: 650с')">
+                <img src="set_baby.jpg">
+                <div class="card-info"><h3>SET: BABY</h3><span class="price">650с</span></div>
+            </div>
+            <div class="card" onclick="showInfo('SET KOLORADO', 'Состав: 40 шт роллов, пицца Маргарита 30см. (Кола не входит). Цена: 1449с')">
+                <img src="set_kolorado.jpg">
+                <div class="card-info"><h3>SET KOLORADO</h3><span class="price">1449с</span></div>
+            </div>
+        </div>
+        <div class="text-list">
+            <div class="list-row" onclick="showInfo('СЕТ АССОРТИ (24 шт)', 'Пицца Пепперони 30см, Крылышки 6шт, Яки Сакура 8шт, Калифорния лосось 8шт, Курица темпура 8шт')"><span>СЕТ АССОРТИ (24 шт)</span><b>1200с</b></div>
+            <div class="list-row" onclick="showInfo('СЕТ САМУРАЙ (36 шт)', 'Филадельфия 8шт, Нагойя 8шт, Колорадо 8шт, Ролл Лосось 6шт, Ролл Огурец 6шт')"><span>СЕТ САМУРАЙ (36 шт)</span><b>1100с</b></div>
+            <div class="list-row" onclick="showInfo('СЕТ ЗАПЕЧЕННЫЙ (36 шт)', 'Кани чиз 8шт, Запеченный лосось 8шт, Калифорния лосось 8шт, Ролл Огурец 6шт, Ролл Лосось 6шт')"><span>СЕТ ЗАПЕЧЕННЫЙ (36 шт)</span><b>940с</b></div>
+        </div>
+    </section>
+
+    <section id="rolls-section" class="content-section">
+        <h2 class="cat-title">РОЛЛЫ</h2>
+        <div class="text-list">
+            <h3>ХОЛОДНЫЕ РОЛЛЫ (14 шт)</h3>
+            <div class="list-row" onclick="showInfo('ФИЛАДЕЛЬФИЯ', 'Сливочный сыр, лосось, огурец')"><span>ФИЛАДЕЛЬФИЯ</span><b>390с</b></div>
+            <div class="list-row" onclick="showInfo('ФИЛАДЕЛЬФИЯ ЖАРЕНЫЙ', 'Лосось, сыр, кляр, панировка')"><span>ФИЛАДЕЛЬФИЯ ЖАРЕНЫЙ</span><b>400с</b></div>
+            <div class="list-row" onclick="showInfo('КАЛИФОРНИЯ КРЕВЕТКИ', 'Креветки, огурец, икра масаго')"><span>КАЛИФОРНИЯ КРЕВЕТКИ</span><b>325с</b></div>
+            <div class="list-row" onclick="showInfo('КАЛИФОРНИЯ ЛОСОСЬ', 'Лосось, огурец, масаго')"><span>КАЛИФОРНИЯ ЛОСОСЬ</span><b>325с</b></div>
+            <div class="list-row" onclick="showInfo('ДРАКОН', 'Угорь, сыр, огурец, унаги соус, кунжут')"><span>ДРАКОН</span><b>370с</b></div>
+            <div class="list-row" onclick="showInfo('ННАГОЙА', 'Снежный краб, масаго, сыр, огурец')"><span>ННАГОЙА</span><b>325с</b></div>
+            <div class="list-row" onclick="showInfo('ПИРАМИДА', 'Сливочный сыр, лосось, огурец (фирменная подача)')"><span>ПИРАМИДА</span><b>360с</b></div>
+            <div class="list-row" onclick="showInfo('УНАГИ РОЛЛЫ', 'Угорь, огурец, унаги соус')"><span>УНАГИ РОЛЛЫ</span><b>299с</b></div>
+            <div class="list-row" onclick="showInfo('КОЛОРАДО', 'Сливочный сыр, огурец, лосось сверху')"><span>КОЛОРАДО</span><b>290с</b></div>
+            <div class="list-row" onclick="showInfo('ЦЕЗАРЬ', 'Курица, салат, соус цезарь, пармезан')"><span>ЦЕЗАРЬ</span><b>280с</b></div>
+            <div class="list-row" onclick="showInfo('ДЕСЕРТ РОЛЛ', 'Сладкий сыр, блинчик, фрукты')"><span>ДЕСЕРТ РОЛЛ</span><b>360с</b></div>
+            <div class="list-row" onclick="showInfo('РОЛЛ ОГУРЕЦ', 'Мини-ролл с огурцом')"><span>РОЛЛ ОГУРЕЦ</span><b>100с</b></div>
+            <div class="list-row" onclick="showInfo('РОЛЛ ЛОСОСЬ', 'Мини-ролл с лососем')"><span>РОЛЛ ЛОСОСЬ</span><b>120с</b></div>
+            <div class="list-row" onclick="showInfo('РОЛЛ УГОРЬ', 'Мини-ролл с угорем')"><span>РОЛЛ УГОРЬ</span><b>130с</b></div>
+
+            <h3>ЖАРЕНЫЕ РОЛЛЫ (7 шт)</h3>
+            <div class="list-row" onclick="showInfo('СИНГАПУР', 'Острый соус, лосось, сыр')"><span>СИНГАПУР <b class="spicy">🌶</b></span><b>390с</b></div>
+            <div class="list-row" onclick="showInfo('ГУДЗОН', 'Краб, сыр, огурец, кляр')"><span>ГУДЗОН <b class="spicy">🌶</b></span><b>310с</b></div>
+            <div class="list-row" onclick="showInfo('ИМПЕРИЯ', 'Угорь, лосось, сливочный сыр')"><span>ИМПЕРИЯ</span><b>350с</b></div>
+            <div class="list-row" onclick="showInfo('ASIA FISH', 'Фирменный жареный ролл Азия Фиш')"><span>ASIA FISH</span><b>385с</b></div>
+            <div class="list-row" onclick="showInfo('КУРИЦА ТЕМПУРА', 'Куриное филе, сливочный сыр')"><span>КУРИЦА ТЕМПУРА</span><b>320с</b></div>
+            <div class="list-row" onclick="showInfo('РОЛЛ АЗИЯ', 'Снежный краб, сыр, огурец')"><span>РОЛЛ АЗИЯ</span><b>290с</b></div>
+            <div class="list-row" onclick="showInfo('ПЕКИН', 'Лосось, сливочный сыр, кляр')"><span>ПЕКИН</span><b>315с</b></div>
+
+            <h3>ЗАПЕЧЕННЫЕ РОЛЛЫ (10 шт)</h3>
+            <div class="list-row" onclick="showInfo('АРИГАТО', 'Краб, сыр, фирменный соус')"><span>АРИГАТО</span><b>360с</b></div>
+            <div class="list-row" onclick="showInfo('КАЛИФОРНИЯ КРЕВЕТКА ЗАП.', 'Креветка, сыр, запеченная шапочка')"><span>КАЛИФОРНИЯ КРЕВЕТКА ЗАП.</span><b>340с</b></div>
+            <div class="list-row" onclick="showInfo('КАЛИФОРНИЯ ЛОСОСЬ ЗАП.', 'Лосось, сыр, запеченная шапочка')"><span>КАЛИФОРНИЯ ЛОСОСЬ ЗАП.</span><b>345с</b></div>
+            <div class="list-row" onclick="showInfo('КАНИ ЧИЗ', 'Снежный краб, сырный соус')"><span>КАНИ ЧИЗ</span><b>285с</b></div>
+            <div class="list-row" onclick="showInfo('ТОРИ ЧИЗ', 'Курица, сырный соус')"><span>ТОРИ ЧИЗ</span><b>295с</b></div>
+            <div class="list-row" onclick="showInfo('ЯКИ САКУРА', 'Лосось, сыр, соус яки')"><span>ЯКИ САКУРА</span><b>280с</b></div>
+            <div class="list-row" onclick="showInfo('ЗАПЕЧЕННЫЙ ЛОСОСЬ', 'Лосось, сыр, соус')"><span>ЗАПЕЧЕННЫЙ ЛОСОСЬ</span><b>315с</b></div>
+            <div class="list-row" onclick="showInfo('РОЛЛ ОГУРЕЦ ЗАП.', 'Огурец, сырная шапочка')"><span>РОЛЛ ОГУРЕЦ ЗАП.</span><b>140с</b></div>
+            <div class="list-row" onclick="showInfo('РОЛЛ ЛОСОСЬ ЗАП.', 'Лосось, сырная шапочка')"><span>РОЛЛ ЛОСОСЬ ЗАП.</span><b>160с</b></div>
+            <div class="list-row" onclick="showInfo('РОЛЛ УГОРЬ ЗАП.', 'Угорь, сырная шапочка')"><span>РОЛЛ УГОРЬ ЗАП.</span><b>170с</b></div>
+        </div>
+    </section>
+
+    <section id="other-section" class="content-section">
+        <h2 class="cat-title">ПИЦЦА, WOK & ЕЩЕ</h2>
+        <div class="text-list">
+            <h3>ПИЦЦА (30см / 40см)</h3>
+            <div class="list-row" onclick="showInfo('МАРГАРИТА', 'Моцарелла, томаты, соус')"><span>МАРГАРИТА</span><b>330/410с</b></div>
+            <div class="list-row" onclick="showInfo('ПЕППЕРОНИ', 'Пепперони, сыр, томатный соус')"><span>ПЕППЕРОНИ</span><b>370/480с</b></div>
+            <div class="list-row" onclick="showInfo('ДВОЙНАЯ ПЕППЕРОНИ', 'Много пепперони, двойной сыр')"><span>ДВОЙНАЯ ПЕППЕРОНИ</span><b>480/580с</b></div>
+            <div class="list-row" onclick="showInfo('ОХОТНИЧЬЯ', 'Колбаски, грибы, сыр')"><span>ОХОТНИЧЬЯ</span><b>390/540с</b></div>
+            <div class="list-row" onclick="showInfo('ЦЕЗАРЬ ПИЦЦА', 'Курица, салат, соус цезарь')"><span>ЦЕЗАРЬ</span><b>365/490с</b></div>
+            <div class="list-row" onclick="showInfo('ASIA FISH ПИЦЦА', 'Фирменная пицца с морепродуктами')"><span>ASIA FISH</span><b>390/540с</b></div>
+            <div class="list-row" onclick="showInfo('ДЕТСКАЯ', 'Нежная пицца для детей')"><span>ДЕТСКАЯ</span><b>360/470с</b></div>
+            <div class="list-row" onclick="showInfo('ТАЙСКИЙ', 'Курица, острый соус, овощи')"><span>ТАЙСКИЙ <b class="spicy">🌶</b></span><b>350/460с</b></div>
+            <div class="list-row" onclick="showInfo('ПИЦЦА ШОКОЛАДОМ', 'Нутелла, фрукты, маршмэллоу')"><span>ПИЦЦА ШОКОЛАДОМ</span><b>410/610с</b></div>
+            <div class="list-row" onclick="showInfo('КУРИНАЯ', 'Куриное филе, соус, сыр')"><span>КУРИНАЯ</span><b>380/490с</b></div>
+
+            <h3>WOK ЛАПША</h3>
+            <div class="list-row" onclick="showInfo('ЛАПША С КУРИЦЕЙ ТЕРИЯКИ', 'Лапша, курица, овощи, соус терияки')"><span>ЛАПША С КУРИЦЕЙ ТЕРИЯКИ</span><b>255с</b></div>
+            <div class="list-row" onclick="showInfo('ГОВЯДИНА С ТЕРИЯКИ', 'Лапша, говядина, овощи, соус терияки')"><span>ГОВЯДИНА С ТЕРИЯКИ</span><b>265с</b></div>
+            <div class="list-row" onclick="showInfo('КУРИЦА ПО-ТАЙСКИ', 'Острая лапша с курицей')"><span>КУРИЦА ПО-ТАЙСКИ <b class="spicy">🌶</b></span><b>250с</b></div>
+            <div class="list-row" onclick="showInfo('КУРИЦА В КИСЛО-СЛАДКОМ', 'Курица, овощи, соус')"><span>КУРИЦА В КИСЛО-СЛАДКОМ</span><b>265с</b></div>
+
+            <h3>ПАСТА, ЗАКУСКИ, САЛАТЫ</h3>
+            <div class="list-row" onclick="showInfo('ФЕТУЧИНЕ С КУРИЦЕЙ', 'Паста, курица, сливочный соус')"><span>ФЕТУЧИНЕ С КУРИЦЕЙ</span><b>280с</b></div>
+            <div class="list-row" onclick="showInfo('ФЕТУЧИНЕ С ЛОСОСЕМ', 'Паста, лосось, сливочный соус')"><span>ФЕТУЧИНЕ С ЛОСОСЕМ</span><b>310с</b></div>
+            <div class="list-row" onclick="showInfo('КУРИЦА В ЛАВАШЕ', 'Курица, овощи, соус')"><span>КУРИЦА В ЛАВАШЕ</span><b>250с</b></div>
+            <div class="list-row" onclick="showInfo('КУРИЦА ФРИ', 'Курица фри с сырным соусом')"><span>КУРИЦА ФРИ С СЫРНЫМ СОУСОМ</span><b>180с</b></div>
+            <div class="list-row" onclick="showInfo('ЦЕЗАРЬ САЛАТ', 'Классический салат цезарь')"><span>ЦЕЗАРЬ САЛАТ</span><b>250с</b></div>
+            <div class="list-row" onclick="showInfo('СВЕЖИЙ САЛАТ', 'Сезонные овощи')"><span>СВЕЖИЙ САЛАТ</span><b>230с</b></div>
+            <div class="list-row" onclick="showInfo('ГРЕЧЕСКИЙ САЛАТ', 'Овощи, фета, оливки')"><span>ГРЕЧЕСКИЙ САЛАТ</span><b>260с</b></div>
+            <div class="list-row" onclick="showInfo('БРОККОЛИ В КИСЛО-СЛАДКОМ', 'Брокколи, овощи, фирменный соус')"><span>БРОККОЛИ В КИСЛО-СЛАДКОМ</span><b>260с</b></div>
+
+            <h3>КРЫЛЫШКИ & СОУСЫ</h3>
+            <div class="list-row"><span>КРЫЛЫШКИ (6 / 9 / 12 / 24 шт)</span><b>240-960с</b></div>
+            <div class="list-row" onclick="showInfo('КИМЧИ / СПАЙС', 'Острые соусы')"><span>КИМЧИ / СПАЙС <b class="spicy">🌶</b></span><b>35с</b></div>
+            <div class="list-row"><span>КЕТЧУП</span><b>35с</b></div>
+            <div class="list-row"><span>СЫРНЫЙ / ЧЕСНОЧНЫЙ</span><b>45с</b></div>
+        </div>
+    </section>
+
+    <div id="info-modal" class="modal" onclick="closeModal()">
+        <div class="modal-box" onclick="event.stopPropagation()">
+            <h2 id="modal-name"></h2>
+            <hr>
+            <p id="modal-ingredients"></p>
+            <button onclick="closeModal()">ЗАКРЫТЬ</button>
+        </div>
+    </div>
+
+    <script>
+        function showInfo(name, ing) {
+            document.getElementById('modal-name').innerText = name;
+            document.getElementById('modal-ingredients').innerText = ing;
+            document.getElementById('info-modal').style.display = 'flex';
+        }
+        function closeModal() { document.getElementById('info-modal').style.display = 'none'; }
+    </script>
+</body>
+</html>
